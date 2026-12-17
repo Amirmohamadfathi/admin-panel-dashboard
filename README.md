@@ -2,7 +2,7 @@
 
 A chic, professional admin panel dashboard built with **vanilla HTML, CSS and JavaScript** plus **Chart.js** — no build step, no framework, just open it and it runs.
 
-**Live demo:** https://amirmohamadfathi.github.io/admin-panel-dashboard/
+**Live demo:** https://hell-developer.github.io/admin-panel-dashboard/
 
 ![AdminPanel dashboard preview](assets/screenshot.png)
 
@@ -60,12 +60,12 @@ Then visit http://localhost:8000 in your browser.
 
 ## Screenshots
 
-Screenshots of the dark and light themes (English and Persian) will be added here. In the meantime, try the [live demo](https://amirmohamadfathi.github.io/admin-panel-dashboard/).
+Screenshots of the dark and light themes (English and Persian) will be added here. In the meantime, try the [live demo](https://hell-developer.github.io/admin-panel-dashboard/).
 
 ## Author
 
-**Amir Mohammad Fathi** — Computer Engineering student building Android apps and open-source tools.
-GitHub: [@Amirmohamadfathi](https://github.com/Amirmohamadfathi) · Telegram: [@amiir_fathi](https://t.me/amiir_fathi)
+**AF Developer** — Computer Engineering student building Android apps and open-source tools.
+GitHub: [@hell-developer](https://github.com/hell-developer) · Telegram: [@postkandi_vpn](https://t.me/postkandi_vpn)
 
 ## License
 
@@ -96,7 +96,7 @@ Released under the [MIT License](LICENSE).
 python -m http.server 8000
 ```
 
-سپس آدرس http://localhost:8000 را باز کنید. نسخه آنلاین: https://amirmohamadfathi.github.io/admin-panel-dashboard/
+سپس آدرس http://localhost:8000 را باز کنید. نسخه آنلاین: https://hell-developer.github.io/admin-panel-dashboard/
 
 ### نویسنده
 

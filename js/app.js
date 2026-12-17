@@ -34,7 +34,7 @@
       darkMode: "Dark mode", darkModeSub: "Use the dark theme across the panel.",
       language: "Language", languageSub: "Interface language and direction.",
       saveChanges: "Save changes",
-      builtBy: "Built by Amir Mohammad Fathi",
+      builtBy: "Built by AF Developer",
       statusCompleted: "Completed", statusPending: "Pending", statusCancelled: "Cancelled",
       statusActive: "Active", statusInactive: "Inactive",
       roleAdminLabel: "Admin", roleManager: "Manager", roleCustomer: "Customer", roleSupport: "Support",
@@ -119,7 +119,7 @@
   ];
 
   var USERS = [
-    { name: "Amir Mohammad Fathi", email: "amir@example.com", role: "admin", status: "active", joined: "2026-01-04" },
+    { name: "AF Developer", email: "af@example.com", role: "admin", status: "active", joined: "2026-01-04" },
     { name: "Sara Ahmadi", email: "sara.ahmadi@example.com", role: "customer", status: "active", joined: "2026-12-14" },
     { name: "Reza Karimi", email: "reza.karimi@example.com", role: "manager", status: "active", joined: "2026-11-28" },
     { name: "Maryam Hosseini", email: "m.hosseini@example.com", role: "support", status: "active", joined: "2026-12-09" },
